@@ -10,5 +10,5 @@
 - NPO法人日本バイオインフォマティクス学会
 ## 協賛
 - [ジェンスクリプト株式会社](https://www.genscript.jp/)
-- [カールツァイス株式会社]()
-- [フロンティアサイエンス]()
+- [カールツァイス株式会社](https://www.zeiss.co.jp/)
+- [株式会社フロンティア・サイエンス](http://www.frontier-science.co.jp/wp/)
