@@ -11,6 +11,7 @@
 ## 主催
 - NPO法人日本バイオインフォマティクス学会
 ## 協賛
+- [Oxford Nanopore Technologies](https://nanoporetech.com/ja)
 - [ジェンスクリプト株式会社](https://www.genscript.jp/)
 - [カールツァイス株式会社](https://www.zeiss.co.jp/)
 - [株式会社フロンティア・サイエンス](http://www.frontier-science.co.jp/wp/)
