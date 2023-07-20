@@ -18,6 +18,7 @@
 
 
 ## 参加申し込み
+[bit.ly/3Q2upye](https://docs.google.com/forms/d/1rCyK8FuOPdAv3W15EKD_fEjw8xZnjUc0WEIdC8nnkTM)
 ## 主催
 - NPO法人日本バイオインフォマティクス学会
 ## 協賛
