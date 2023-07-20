@@ -1,4 +1,3 @@
-<img width="355" alt="image" src="https://github.com/satoxlab/hokkaido_bio_mix-up_01/assets/66337673/0b7a64b7-6fbb-41f9-ae35-9845c753fee8"><br>
-
-<img width="100" alt="image" src="https://github.com/satoxlab/hokkaido_bio_mix-up_01/assets/66337673/f95935c5-9408-483f-9db6-809595d129c8)">
-<img width="100" alt="image" src="https://github.com/satoxlab/hokkaido_bio_mix-up_01/assets/66337673/dbb3e047-6375-47ac-81b5-6c4ddd8df172">
+<img width="355" alt="image" src="https://github.com/satoxlab/hokkaido_bio_mix-up_01/assets/66337673/a2e4323f-7396-44f0-bcf7-82d9561ca18a">
+<br>
+<img width="100" alt="image" src="https://github.com/satoxlab/hokkaido_bio_mix-up_01/assets/66337673/14bcd8aa-3cb9-4f84-ba8a-4bb361c17aa6"><img width="100" alt="image" src="https://github.com/satoxlab/hokkaido_bio_mix-up_01/assets/66337673/a2c84af6-c1c8-4a82-aec2-319375733225">
