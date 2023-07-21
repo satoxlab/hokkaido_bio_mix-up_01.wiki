@@ -22,6 +22,8 @@
 2. ジェンスクリプト株式会社
 3. カールツァイス株式会社
 
+<sup>#1</sup> ポスターセッションは会場の都合上、ポスターを掲示しません。各自にA4用紙数枚に内容を納めていただいて、W109のスペース内でラウンドテーブル・ディスカッション形式で行います。
+
 
 ## 参加申し込み
 [bit.ly/3Q2upye](https://docs.google.com/forms/d/1rCyK8FuOPdAv3W15EKD_fEjw8xZnjUc0WEIdC8nnkTM)
