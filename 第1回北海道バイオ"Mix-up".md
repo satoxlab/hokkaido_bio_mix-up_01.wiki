@@ -16,7 +16,7 @@
 ## プログラム概要
 - 基調講演：　[大林 武　博士](https://www.bio.is.tohoku.ac.jp/)
 - 一般公演
-- ポスターセッション
+- ポスターセッション<sup>#1</sup>
 - テクニカルセミナー
 1. Oxford Nanopore Technologies
 2. ジェンスクリプト株式会社
