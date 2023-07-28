@@ -29,9 +29,9 @@
 
 ## 参加申し込み
 [bit.ly/3Q2upye](https://docs.google.com/forms/d/1rCyK8FuOPdAv3W15EKD_fEjw8xZnjUc0WEIdC8nnkTM)
-## 主催
+
+## 共催
 - NPO法人日本バイオインフォマティクス学会
-## 協賛
 - [Oxford Nanopore Technologies](https://nanoporetech.com/ja)
 - [ジェンスクリプト株式会社](https://www.genscript.jp/)
 - [カールツァイス株式会社](https://www.zeiss.co.jp/)
