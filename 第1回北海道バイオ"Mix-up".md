@@ -25,9 +25,9 @@
 
 - ポスターセッション<sup>#2</sup>
 - テクニカルセミナー
-1. Oxford Nanopore Technologies
-2. ジェンスクリプト株式会社
-3. カールツァイス株式会社
+1. [Oxford Nanopore Technologies](https://nanoporetech.com/ja)
+2. [ジェンスクリプト株式会社](https://www.genscript.jp/)
+3. [カールツァイス株式会社](https://www.zeiss.co.jp/)
 
 <sup>#1 口頭発表は15分/人のスロット、30分/人のスロットを想定しています。</sup>
 <br>
