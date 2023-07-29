@@ -16,11 +16,11 @@
 ## プログラム概要
 - 基調講演：　[大林 武　博士](https://www.bio.is.tohoku.ac.jp/)
 - 一般公演<sup>#1</sup>
-* 久保田 晋平 博士　(北海道大学遺伝子病制御研究所)
-* 前田 智也 博士 (北海道大学大学院農学研究院)
-* 柄澤 匠　氏 (北海道大学大学院 環境科学院)
-* 森本　菜央　博士 (北海道大学遺伝子病制御研究所)
-* 山岸 潤也 博士　（北海道大学 人獣共通感染症国際共同研究所）
+* [久保田 晋平 博士](https://researchmap.jp/kubotashimpei)　(北海道大学遺伝子病制御研究所)
+* [前田 智也 博士](http://lab.agr.hokudai.ac.jp/biseibutsu/ja/maeda.html) (北海道大学大学院農学研究院)
+* [柄澤 匠　氏](https://noah.ees.hokudai.ac.jp/koshi/members.html) (北海道大学大学院 環境科学院)
+* [森本　菜央　博士](https://www.igm.hokudai.ac.jp/molcell/) (北海道大学遺伝子病制御研究所)
+* [山岸 潤也 博士](https://www.czc.hokudai.ac.jp/collabed/people/)　（北海道大学 人獣共通感染症国際共同研究所）
 
 
 - ポスターセッション<sup>#2</sup>
