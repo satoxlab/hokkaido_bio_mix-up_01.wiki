@@ -14,17 +14,17 @@
 また、この数年、このような企画が躊躇され、学生を含む若手研究者にとっては対面・オンサイトでの研究交流の経験が失われている。本研究会では若手研究者の参加をサポートしますので、積極的な参加を期待しています。
 
 ## [プログラム](https://github.com/satoxlab/hokkaido_bio_mix-up_01/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0)概要
-- 基調講演：　[大林 武　博士](https://www.bio.is.tohoku.ac.jp/)（東北大学大学院情報科学研究科）
+- 基調講演：　[大林 武　博士](https://www.bio.is.tohoku.ac.jp/)（東北大学大学院情報科学研究科） TBA
 - 一般公演<sup>#1</sup>
 * [久保田 晋平 博士](https://researchmap.jp/kubotashimpei)　(北海道大学遺伝子病制御研究所)
 「組織透明化技術を用いた三次元空間解析」
-* [森本　菜央　博士](https://www.igm.hokudai.ac.jp/molcell/) (北海道大学遺伝子病制御研究所)
-* [砂川 純也　氏](https://altair.sci.hokudai.ac.jp/infmcb/members.html) (北海道大学大学院先端生命科学研究院)
-* [前田 智也 博士](http://lab.agr.hokudai.ac.jp/biseibutsu/ja/maeda.html) (北海道大学大学院農学研究院)
-* [柄澤 匠　氏](https://noah.ees.hokudai.ac.jp/koshi/members.html) (北海道大学大学院 環境科学院)
-- [石神 広太 博士](https://www.researchgate.net/profile/Kota-Ishigami/research) (北海道大学大学院農学研究院)
-- [森村 洋行　博士](https://researchmap.jp/morimu_hiro) (産業技術総合研究所 生物プロセス研究部門）
-* [山岸 潤也 博士](https://www.czc.hokudai.ac.jp/collabed/people/)　（北海道大学 人獣共通感染症国際共同研究所）
+* [森本　菜央　博士](https://www.igm.hokudai.ac.jp/molcell/) (北海道大学遺伝子病制御研究所)TBA
+* [砂川 純也　氏](https://altair.sci.hokudai.ac.jp/infmcb/members.html) (北海道大学大学院先端生命科学研究院)TBA
+* [前田 智也 博士](http://lab.agr.hokudai.ac.jp/biseibutsu/ja/maeda.html) (北海道大学大学院農学研究院)TBA
+* [柄澤 匠　氏](https://noah.ees.hokudai.ac.jp/koshi/members.html) (北海道大学大学院 環境科学院)TBA
+- [石神 広太 博士](https://www.researchgate.net/profile/Kota-Ishigami/research) (北海道大学大学院農学研究院)TBA
+- [森村 洋行　博士](https://researchmap.jp/morimu_hiro) (産業技術総合研究所 生物プロセス研究部門）TBA
+* [山岸 潤也 博士](https://www.czc.hokudai.ac.jp/collabed/people/)　（北海道大学 人獣共通感染症国際共同研究所）TBA
 
 
 - ポスターセッション<sup>#2</sup>
