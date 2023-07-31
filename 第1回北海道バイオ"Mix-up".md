@@ -16,8 +16,8 @@
 ## [プログラム](https://github.com/satoxlab/hokkaido_bio_mix-up_01/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0)概要
 - 基調講演：　[大林 武　博士](https://www.bio.is.tohoku.ac.jp/)（東北大学大学院情報科学研究科）
 - 一般公演<sup>#1</sup>
-* [久保田 晋平 博士](https://researchmap.jp/kubotashimpei)　(北海道大学遺伝子病制御研究所)「組織透明化技術を用いた三次元空間解析
-」
+* [久保田 晋平 博士](https://researchmap.jp/kubotashimpei)　(北海道大学遺伝子病制御研究所)
+「組織透明化技術を用いた三次元空間解析」
 * [森本　菜央　博士](https://www.igm.hokudai.ac.jp/molcell/) (北海道大学遺伝子病制御研究所)
 * [砂川 純也　氏](https://altair.sci.hokudai.ac.jp/infmcb/members.html) (北海道大学大学院先端生命科学研究院)
 * [前田 智也 博士](http://lab.agr.hokudai.ac.jp/biseibutsu/ja/maeda.html) (北海道大学大学院農学研究院)
