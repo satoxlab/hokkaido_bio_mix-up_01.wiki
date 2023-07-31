@@ -39,6 +39,7 @@
 
 ## 参加申し込み
 [bit.ly/3Q2upye](https://docs.google.com/forms/d/1rCyK8FuOPdAv3W15EKD_fEjw8xZnjUc0WEIdC8nnkTM)
+（口頭発表は多数の申し込みをいただき、ほぼ全てのスロットが埋まりました。7/31以降はバイオインフォマティクスを中心とした内容のみを１題受け付けます）
 
 ## 共催
 - NPO法人日本バイオインフォマティクス学会
