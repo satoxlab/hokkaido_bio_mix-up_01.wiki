@@ -24,7 +24,7 @@
 * [山口　良文 博士](http://www.lowtem.hokudai.ac.jp/hibernation/styled-2/)(北海道大学低温科学研究所) 「冬眠する哺乳類シリアンハムスターに特有の遺伝子探索の試み」
 * [柄澤 匠　氏](https://noah.ees.hokudai.ac.jp/koshi/members.html) (北海道大学大学院 環境科学院)　TBA
 - [石神 広太 博士](https://www.researchgate.net/profile/Kota-Ishigami/research) (北海道大学大学院農学研究院)　「昆虫-微生物共生系におけるトロイの木馬戦略の発見」
-- [森村 洋行　博士](https://researchmap.jp/morimu_hiro) (産業技術総合研究所 生物プロセス研究部門）　TBA
+- [森村 洋行　博士](https://researchmap.jp/morimu_hiro) (産業技術総合研究所 生物プロセス研究部門）　「道産ブドウを守る！　ブドウ害虫の生態調査と腸内細菌叢解析」
 * [山岸 潤也 博士](https://www.czc.hokudai.ac.jp/collabed/people/)　（北海道大学 人獣共通感染症国際共同研究所）　TBA
 
 
