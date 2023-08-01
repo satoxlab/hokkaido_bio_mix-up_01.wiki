@@ -16,7 +16,7 @@
 ## [プログラム](https://github.com/satoxlab/hokkaido_bio_mix-up_01/wiki/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0)概要
 - 基調講演：　[大林 武　博士](https://www.bio.is.tohoku.ac.jp/)（東北大学大学院情報科学研究科） TBA
 - 特別講演: [長田 直樹　博士]()(北海道大学大学院情報科学研究院)「ゲノム多様性のバイオインフォマティクス解析：野生ハツカネズミの歴史とゲノム進化」
-- 一般公演<sup>#1</sup>
+- 一般公演
 * [久保田 晋平 博士](https://researchmap.jp/kubotashimpei)　(北海道大学遺伝子病制御研究所)
 「組織透明化技術を用いた三次元空間解析」
 * [森本　菜央　博士](https://www.igm.hokudai.ac.jp/molcell/) (北海道大学遺伝子病制御研究所)　TBA
@@ -29,20 +29,17 @@
 * [山岸 潤也 博士](https://www.czc.hokudai.ac.jp/collabed/people/)　（北海道大学 人獣共通感染症国際共同研究所）　TBA
 
 
-- ポスターセッション<sup>#2</sup>
+- ポスターセッション
 - テクニカルセミナー
 1. [Oxford Nanopore Technologies](https://nanoporetech.com/ja)
 2. [ジェンスクリプト株式会社](https://www.genscript.jp/)
 3. [カールツァイス株式会社](https://www.zeiss.co.jp/)
 
-<sup>#1 口頭発表は15分/人のスロット、30分/人のスロットを想定しています。</sup>
-<br>
-<sup>#2 ポスターセッションは会場の都合上、ポスターを掲示しません。各自にA4用紙数枚に内容を納めていただいて、W109のスペース内でラウンドテーブル・ディスカッション形式で行います。</sup>
 
 
 ## 参加申し込み
 [bit.ly/3Q2upye](https://docs.google.com/forms/d/1rCyK8FuOPdAv3W15EKD_fEjw8xZnjUc0WEIdC8nnkTM)
-（口頭発表は多数の申し込みをいただき、ほぼ全てのスロットが埋まりました。7/31以降はバイオインフォマティクスを中心とした内容のみを１題受け付けます）
+（口頭発表に多数の申し込みをいただき、ありがとうございました。口頭発表の受付は締め切りました）
 
 ## 共催
 - NPO法人日本バイオインフォマティクス学会
