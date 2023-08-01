@@ -26,7 +26,7 @@
 * [柄澤 匠　氏](https://noah.ees.hokudai.ac.jp/koshi/members.html) (北海道大学大学院 環境科学院)　「ショウジョウバエの水玉模様の獲得におけるcis制御の進化」
 - [石神 広太 博士](https://www.researchgate.net/profile/Kota-Ishigami/research) (北海道大学大学院農学研究院)　「昆虫-微生物共生系におけるトロイの木馬戦略の発見」
 - [森村 洋行　博士](https://researchmap.jp/morimu_hiro) (産業技術総合研究所 生物プロセス研究部門）　「道産ブドウを守る！　ブドウ害虫の生態調査と腸内細菌叢解析」
-* [山岸 潤也 博士](https://www.czc.hokudai.ac.jp/collabed/people/)　（北海道大学 人獣共通感染症国際共同研究所）　TBA
+* [山岸 潤也 博士](https://www.czc.hokudai.ac.jp/collabed/people/)　（北海道大学 人獣共通感染症国際共同研究所）　「実験進化アプローチによるBabesia bovisの宿主特異性に関する解析」
 
 
 - ポスターセッション
