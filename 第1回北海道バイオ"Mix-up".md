@@ -20,7 +20,7 @@
 * [久保田 晋平 博士](https://researchmap.jp/kubotashimpei)　(北海道大学遺伝子病制御研究所)
 「組織透明化技術を用いた三次元空間解析」
 * [森本　菜央　博士](https://www.igm.hokudai.ac.jp/molcell/) (北海道大学遺伝子病制御研究所)　「ストレスに応答して翻訳後修飾酵素がターゲットをスイッチする分子機構」
-* [砂川 純也　氏](https://altair.sci.hokudai.ac.jp/infmcb/members.html) (北海道大学大学院先端生命科学研究院)　TBA
+* [砂川 純也　氏](https://altair.sci.hokudai.ac.jp/infmcb/members.html) (北海道大学大学院先端生命科学研究院)　「繰り返す環境変動を用いて細胞集団の自動制御を行う人工生態系の構築とその応用可能性」
 * [前田 智也 博士](http://lab.agr.hokudai.ac.jp/biseibutsu/ja/maeda.html) (北海道大学大学院農学研究院)　「異種間相互作用による薬剤耐性進化ダイナミクスへの影響」
 * [山口　良文 博士](http://www.lowtem.hokudai.ac.jp/hibernation/styled-2/)(北海道大学低温科学研究所) 「冬眠する哺乳類シリアンハムスターに特有の遺伝子探索の試み」
 * [柄澤 匠　氏](https://noah.ees.hokudai.ac.jp/koshi/members.html) (北海道大学大学院 環境科学院)　「ショウジョウバエの水玉模様の獲得におけるcis制御の進化」
